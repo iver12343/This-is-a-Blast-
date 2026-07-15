@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7f9428ea316cc174589d629c70aeedfe, type: 3}
+  m_Name: BlockConfig
+  m_EditorClassIdentifier: Assembly-CSharp::BlockConfig
+  colorEntries:
+  - colorType: 1
+    sprite: {fileID: 21300000, guid: 712e2e066a22fb84fa96208331a00b50, type: 3}
+  - colorType: 2
+    sprite: {fileID: 21300000, guid: ac28245ac913c9147bb79c577116b21a, type: 3}
+  - colorType: 3
+    sprite: {fileID: 21300000, guid: fc78c8213bb10fd49b1069257a1b0599, type: 3}
+  - colorType: 4
+    sprite: {fileID: 21300000, guid: c648599b1f9cfae4ba5c6817cee449db, type: 3}
+  - colorType: 5
+    sprite: {fileID: 21300000, guid: 2a2199c77ffbc2d49a4c346ae75bb3ec, type: 3}
+  - colorType: 5
+    sprite: {fileID: 21300000, guid: 2a2199c77ffbc2d49a4c346ae75bb3ec, type: 3}
+  - colorType: 6
+    sprite: {fileID: 21300000, guid: c9c2e330603b0e94eb3bb8071ee0c7e7, type: 3}
+  - colorType: 7
+    sprite: {fileID: 21300000, guid: 899b839207290ec45888e471a49cbb48, type: 3}
+  - colorType: 8
+    sprite: {fileID: 21300000, guid: cb698ae33ae9eda46942c7f725edc4f0, type: 3}
+  - colorType: 7
+    sprite: {fileID: 21300000, guid: 899b839207290ec45888e471a49cbb48, type: 3}
+  - colorType: 10
+    sprite: {fileID: 21300000, guid: d8814afc88e4a46428b4b59c7b1842a1, type: 3}
+  - colorType: 10
+    sprite: {fileID: 21300000, guid: d8814afc88e4a46428b4b59c7b1842a1, type: 3}
